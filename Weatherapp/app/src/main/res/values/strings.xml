@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Weather App</string>
+    <string name="choose_city">Find a City</string>
+    <string name="title_login">Welcome Back</string>
+    <string name="subtitle_login">Sign in to continue</string>
+    <string name="title_register">Create Account</string>
+    <string name="subtitle_register">Sign up to get started</string>
+    <string name="hint_email">Email Address</string>
+    <string name="hint_password">Password</string>
+    <string name="action_login">Sign In</string>
+    <string name="action_register">Sign Up</string>
+    <string name="prompt_register">New here? Create an account</string>
+    <string name="prompt_login">Already have an account? Sign In</string>
+    <string name="nav_favorites">Saved Places</string>
+    <string name="nav_search">Explore</string>
+    <string name="menu_logout">Log Out</string>
+</resources>
